@@ -1,0 +1,272 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: url('bg2.jpg')  center fixed;
+  background-size: cover;
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+
+/* Header Style */
+header {
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  padding: 60px 20px;
+  text-align: center;
+  backdrop-filter: blur(10px);
+}
+
+/* Navigation */
+nav {
+  background: rgba(0, 0, 0, 0.4);
+  text-align: center;
+  padding: 15px 0;
+  backdrop-filter: blur(6px);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #ee69ff;
+}
+
+/* Section Cards with Glass Effect */
+section {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  padding: 40px 30px;
+  margin: 40px auto;
+  width: 90%;
+  max-width: 1000px;
+  color: #ffffff;
+}
+
+/* Skills */
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  list-style: none;
+  margin-top: 10px;
+}
+
+.skills-list li {
+  background: #ff69d2;
+  color: #2b2b2b;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-weight: 600;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Project Section */
+.projects {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.project {
+  display: flex;
+  gap: 15px;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.1));
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 25px;
+  color: #fff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.project:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 18px 30px rgba(255, 7, 193, 0.35);
+  border-color: rgba(255, 255, 255, 0.267);
+}
+
+.project h3 {
+  color: #ff69f8;
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+.project-icon {
+  font-size: 2.5rem;
+  margin-top: 5px;
+  color: #ff07de;
+  flex-shrink: 0;
+  animation: pulse 2s infinite;
+}
+
+.project p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Pulse animation */
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.85;
+  }
+}
+
+/* Certifications & Achievements */
+#certifications, #achievements {
+  margin: 50px auto;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  width: 90%;
+  max-width: 1000px;
+  transition: transform 0.3s ease;
+}
+
+#certifications:hover, #achievements:hover {
+  transform: scale(1.01);
+}
+
+#certifications h2, #achievements h2 {
+  color: #ffbe69;
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.certification-list, .achievements-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0 auto;
+  max-width: 900px;
+}
+
+.certification-list li, .achievements-list li {
+  margin: 12px 0;
+  font-size: 1rem;
+  color: #f0f0f0;
+  padding-left: 28px;
+  position: relative;
+  line-height: 1.6;
+}
+
+.certification-list li::before, .achievements-list li::before {
+  content: "✔️";
+  position: absolute;
+  left: 0;
+  color: #ffbe69;
+  font-size: 1rem;
+}
+
+/* Footer */
+footer {
+  background: rgba(0, 0, 0, 0.6);
+  color: #ddd;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 40px;
+  font-size: 0.9rem;
+}
+
+/* About Me Layout */
+.about-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 25px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.about-photo {
+  width: 180px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+  flex-shrink: 0;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.about-photo:hover {
+  transform: scale(1.08);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.about-summary {
+  flex: 1;
+  min-width: 260px;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+/* Resume Button */
+.resume-button {
+  display: inline-block;
+  margin-top: 15px;
+  background: #ffd369;
+  color: #2b2b2b;
+  padding: 12px 24px;
+  border-radius: 25px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.resume-button:hover {
+  background: #e0b340;
+  color: #000;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .about-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .about-photo {
+    margin-bottom: 20px;
+  }
+
+  .projects {
+    flex-direction: column;
+  }
+
+  .project {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
